@@ -1,6 +1,0 @@
-{
-  "versionCode": 44,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/AJMALSER/codeverse-updates/releases/download/v1.0.2/CODEVERSE.apk",
-  "notes": "Online code runs fixed (now on the free Judge0 runner with Wandbox fallback). In-app updates added: new versions arrive inside the app."
-}
