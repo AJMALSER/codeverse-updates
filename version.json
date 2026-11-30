@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/AJMALSER/codeverse-updates/releases/download/v1.4.0/CODEVERSE-apk.zip",
-  "notes": "Full 3D update: the draggable glass-shard 3D scene now sits on Home, Academies, Studio and Profile, and every card, button, chip and bottom-bar tab tilts in 3D toward your finger and springs back. Includes all 1.2.0 animations and the 1.0.9 Profile crash fix."
+  "versionCode": 56,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/AJMALSER/codeverse-updates/releases/download/v1.5.0/CODEVERSE-apk.zip",
+  "notes": "Aurora motion update: a living aurora background drifts behind every screen with rising spark particles, the 3D shard scene gains glow halos, constellation links, sparks and a tap ripple, every glass card gets a light sweep when it appears, buttons carry a moving gradient, and screens now scale as they slide. Includes all 1.4.0 3D, 1.2.0 animations and the 1.0.9 Profile crash fix."
 }
