@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/AJMALSER/codeverse-updates/releases/download/v1.6.0/CODEVERSE-apk.zip",
-  "notes": "Code runner fixes: Java works with any class name, input box for programs that read input, async/await and timers in JavaScript, clearer errors, starter code for every language, and new Rust, C#, Ruby, Swift, Dart and Bash."
+  "versionCode": 58,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/AJMALSER/codeverse-updates/releases/download/v1.7.0/CODEVERSE-apk.zip",
+  "notes": "Python turtle graphics now run in the app (drawing, animation, time.sleep). Run output and drawings can be viewed full screen. Includes the 1.6.0 runner fixes."
 }
