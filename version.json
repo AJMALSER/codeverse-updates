@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/AJMALSER/codeverse-updates/releases/download/v1.5.0/CODEVERSE-apk.zip",
-  "notes": "Aurora motion update: a living aurora background drifts behind every screen with rising spark particles, the 3D shard scene gains glow halos, constellation links, sparks and a tap ripple, every glass card gets a light sweep when it appears, buttons carry a moving gradient, and screens now scale as they slide. Includes all 1.4.0 3D, 1.2.0 animations and the 1.0.9 Profile crash fix."
+  "versionCode": 57,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/AJMALSER/codeverse-updates/releases/download/v1.6.0/CODEVERSE-apk.zip",
+  "notes": "Code runner fixes: Java works with any class name, input box for programs that read input, async/await and timers in JavaScript, clearer errors, starter code for every language, and new Rust, C#, Ruby, Swift, Dart and Bash."
 }
